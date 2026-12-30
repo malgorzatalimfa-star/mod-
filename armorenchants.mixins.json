@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.armorenchants.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ParticleMixin", "WeatherMixin", "VignetteMixin", "EntityMixin", "BossBarMixin", "EffectsMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

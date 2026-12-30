@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "armorenchants",
+  "version": "1.1.0",
+  "name": "Armor Enchants HUD",
+  "description": "Pokazuje enchanty na zbroi gracza.",
+  "environment": "client",
+  "mixins": ["armorenchants.mixins.json"],
+  "entrypoints": { "client": ["pl.armorenchants.ArmorEnchantsClient", "pl.armorenchants.OptimizeClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
